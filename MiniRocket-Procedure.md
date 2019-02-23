@@ -16,7 +16,8 @@ Here you can learn how to setup and operate the Mini Rocket Launcher for SDSU Ro
 * Power Strip
 * Safety Glasses (at least 3 pairs)
 
-## Setup (DO NOT SET RASPBERRY PIS ON METAL SURFACE)
+## Setup 
+(OBVIOUS DISCLAIMER: DO NOT SET RASPBERRY PIS ON METAL SURFACE)
 ### Launch Pad (Raspberry Pi next to Air Compressor)
 1. Power on router
 2. Install solenoid on compressor with green tubing
@@ -34,7 +35,7 @@ Here you can learn how to setup and operate the Mini Rocket Launcher for SDSU Ro
 7. If "Failed To Connect" shows up under connection status, contact Karl Parks
 8. Otherwise, you're a go to launch rockets!
 
-## Operation Mini Rocket Launch
+## Operation
 1. Install Foam Rocket on Launch Pad
 2. Ensure proper Safety Glasses are worn for "Rocket Scientists"
 3. Ensure downrange of launch pad has no hazards
