@@ -15,6 +15,7 @@ Here you can learn how to setup and operate the Mini Rocket Launcher for SDSU Ro
 * Extension Cord
 * Power Strip
 * Safety Glasses (at least 3 pairs)
+* USB Portable Power supply (if you want a portable touchscreen)
 
 ## Setup 
 (OBVIOUS DISCLAIMER: DO NOT SET RASPBERRY PIS ON METAL SURFACE)
