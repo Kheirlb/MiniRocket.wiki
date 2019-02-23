@@ -1,6 +1,7 @@
 # Welcome to the MiniRocket wiki!
 
 Here you can learn how to setup and operate the Mini Rocket Launcher for SDSU Rocket Project Activities.
+Use the images in this google drive folder as an extra resource to make sure all materials have been accounted for and the proper setup procedure has been followed. https://drive.google.com/drive/folders/1K_MirNLuWqYQY_tjhINLYUgrsZ1g7deY?usp=sharing
 
 ## Materials Required:
 * Raspberry Pi Touchscreen (with Pi and micro USB cord splitter plugged in)
